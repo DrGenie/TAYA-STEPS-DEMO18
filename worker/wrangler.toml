@@ -1,0 +1,13 @@
+name = "taya-assistant"
+main = "index.js"
+compatibility_date = "2025-01-01"
+
+# The API key is NOT set here. Secrets never go in this file, because this file
+# goes in your repository. Set it once with:
+#
+#   npx wrangler secret put GEMINI_API_KEY
+#
+# Wrangler stores it encrypted on Cloudflare and it never touches git.
+
+[observability]
+enabled = true
