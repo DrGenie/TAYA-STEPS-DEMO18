@@ -23,7 +23,7 @@ window.TAYA_CONFIG = {
      built-in explainer that runs entirely in the browser. Adding the URL
      upgrades it from canned answers to a real conversation.
      ------------------------------------------------------------------ */
-  assistantEndpoint: '',
+  assistantEndpoint: 'https://taya-assistant.mesfin-genie.workers.dev',
 
   /* Which model the Worker should call. The Worker ignores anything not on
      its own allow list, so this cannot be used to run up a bill on a
