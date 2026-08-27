@@ -10,10 +10,7 @@
 
 // Only these sites may use your Worker. Without this, anyone can point their
 // own page at it and spend your quota.
-const ALLOWED_ORIGINS = [
-  'https://mesfingenie.com',
-  'http://localhost:8000'          // remove before going live if you like
-];
+const ALLOWED_ORIGINS = ['https://mesfingenie.com'];
 
 // A client cannot ask for a different model, so it cannot run up a bill on one.
 const ALLOWED_MODELS = ['gemini-2.0-flash', 'gemini-2.0-flash-lite'];
